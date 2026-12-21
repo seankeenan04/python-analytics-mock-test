@@ -1,6 +1,6 @@
 # Python for Analytics: pandas, matplotlib and statsmodels
 
-A timed practice test from the DCU module **BAA1118 Programming for Analytics & AI** (Autumn 2026): one hour, 50 marks, done in a Jupyter notebook in VS Code.
+A timed practice test from the DCU module BAA1118 Programming for Analytics & AI (Autumn 2026): one hour, 50 marks, done in a Jupyter notebook in VS Code.
 
 The dataset is made-up ratings of 20 dishes at 90+ restaurants ("Nando's Around the World"), with a second table of restaurant details such as waiting times.
 
