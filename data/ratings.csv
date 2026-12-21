@@ -1,0 +1,1801 @@
+restaurant,dish,liked
+R02,1/4 Chicken,0
+R02,Butterfly Chicken,1
+R02,Chicken Burger,0
+R02,Chicken Pitta,0
+R02,Chicken Thighs,1
+R02,Chicken Wings,1
+R02,Chicken Wrap,1
+R02,Coleslaw,0
+R02,Corn on the Cob,1
+R02,Creamy Mash,0
+R02,Garlic Bread,0
+R02,Halloumi Burger,1
+R02,Halloumi Sticks,1
+R02,Hummus,0
+R02,Macho Peas,0
+R02,Mixed Leaf Salad,0
+R02,Pastel de Nata,1
+R02,Peri-Peri Chips,0
+R02,Spicy Rice,1
+R02,Veggie Burger,1
+R03,1/4 Chicken,1
+R03,Butterfly Chicken,1
+R03,Chicken Burger,1
+R03,Chicken Pitta,1
+R03,Chicken Thighs,0
+R03,Chicken Wings,1
+R03,Chicken Wrap,1
+R03,Coleslaw,1
+R03,Corn on the Cob,1
+R03,Creamy Mash,1
+R03,Garlic Bread,0
+R03,Halloumi Burger,1
+R03,Halloumi Sticks,1
+R03,Hummus,1
+R03,Macho Peas,1
+R03,Mixed Leaf Salad,0
+R03,Pastel de Nata,1
+R03,Peri-Peri Chips,1
+R03,Spicy Rice,0
+R03,Veggie Burger,1
+R04,1/4 Chicken,1
+R04,Butterfly Chicken,1
+R04,Chicken Burger,0
+R04,Chicken Pitta,1
+R04,Chicken Thighs,1
+R04,Chicken Wings,1
+R04,Chicken Wrap,0
+R04,Coleslaw,1
+R04,Corn on the Cob,1
+R04,Creamy Mash,1
+R04,Garlic Bread,0
+R04,Halloumi Burger,0
+R04,Halloumi Sticks,0
+R04,Hummus,1
+R04,Macho Peas,0
+R04,Mixed Leaf Salad,0
+R04,Pastel de Nata,1
+R04,Peri-Peri Chips,1
+R04,Spicy Rice,1
+R04,Veggie Burger,1
+R05,1/4 Chicken,1
+R05,Butterfly Chicken,1
+R05,Chicken Burger,0
+R05,Chicken Pitta,0
+R05,Chicken Thighs,1
+R05,Chicken Wings,0
+R05,Chicken Wrap,1
+R05,Coleslaw,1
+R05,Corn on the Cob,1
+R05,Creamy Mash,1
+R05,Garlic Bread,0
+R05,Halloumi Burger,1
+R05,Halloumi Sticks,0
+R05,Hummus,0
+R05,Macho Peas,0
+R05,Mixed Leaf Salad,0
+R05,Pastel de Nata,1
+R05,Peri-Peri Chips,1
+R05,Spicy Rice,1
+R05,Veggie Burger,1
+R06,1/4 Chicken,0
+R06,Butterfly Chicken,1
+R06,Chicken Burger,0
+R06,Chicken Pitta,1
+R06,Chicken Thighs,1
+R06,Chicken Wings,1
+R06,Chicken Wrap,1
+R06,Coleslaw,1
+R06,Corn on the Cob,1
+R06,Creamy Mash,0
+R06,Garlic Bread,1
+R06,Halloumi Burger,1
+R06,Halloumi Sticks,1
+R06,Hummus,1
+R06,Macho Peas,1
+R06,Mixed Leaf Salad,0
+R06,Pastel de Nata,1
+R06,Peri-Peri Chips,1
+R06,Spicy Rice,0
+R06,Veggie Burger,1
+R07,1/4 Chicken,0
+R07,Butterfly Chicken,1
+R07,Chicken Burger,1
+R07,Chicken Pitta,1
+R07,Chicken Thighs,1
+R07,Chicken Wings,0
+R07,Chicken Wrap,0
+R07,Coleslaw,0
+R07,Corn on the Cob,1
+R07,Creamy Mash,0
+R07,Garlic Bread,0
+R07,Halloumi Burger,0
+R07,Halloumi Sticks,1
+R07,Hummus,1
+R07,Macho Peas,1
+R07,Mixed Leaf Salad,0
+R07,Pastel de Nata,1
+R07,Peri-Peri Chips,1
+R07,Spicy Rice,0
+R07,Veggie Burger,1
+R09,1/4 Chicken,1
+R09,Butterfly Chicken,1
+R09,Chicken Burger,0
+R09,Chicken Pitta,0
+R09,Chicken Thighs,0
+R09,Chicken Wings,0
+R09,Chicken Wrap,1
+R09,Coleslaw,1
+R09,Corn on the Cob,1
+R09,Creamy Mash,1
+R09,Garlic Bread,0
+R09,Halloumi Burger,1
+R09,Halloumi Sticks,0
+R09,Hummus,0
+R09,Macho Peas,0
+R09,Mixed Leaf Salad,0
+R09,Pastel de Nata,0
+R09,Peri-Peri Chips,0
+R09,Spicy Rice,0
+R09,Veggie Burger,1
+R10,1/4 Chicken,0
+R10,Butterfly Chicken,1
+R10,Chicken Burger,1
+R10,Chicken Pitta,0
+R10,Chicken Thighs,0
+R10,Chicken Wings,1
+R10,Chicken Wrap,1
+R10,Coleslaw,1
+R10,Corn on the Cob,1
+R10,Creamy Mash,1
+R10,Garlic Bread,0
+R10,Halloumi Burger,1
+R10,Halloumi Sticks,0
+R10,Hummus,0
+R10,Macho Peas,0
+R10,Mixed Leaf Salad,0
+R10,Pastel de Nata,1
+R10,Peri-Peri Chips,1
+R10,Spicy Rice,0
+R10,Veggie Burger,1
+R11,1/4 Chicken,1
+R11,Butterfly Chicken,1
+R11,Chicken Burger,1
+R11,Chicken Pitta,0
+R11,Chicken Thighs,1
+R11,Chicken Wings,0
+R11,Chicken Wrap,1
+R11,Coleslaw,1
+R11,Corn on the Cob,1
+R11,Creamy Mash,1
+R11,Garlic Bread,0
+R11,Halloumi Burger,0
+R11,Halloumi Sticks,0
+R11,Hummus,1
+R11,Macho Peas,0
+R11,Mixed Leaf Salad,0
+R11,Pastel de Nata,0
+R11,Peri-Peri Chips,1
+R11,Spicy Rice,1
+R11,Veggie Burger,1
+R12,1/4 Chicken,0
+R12,Butterfly Chicken,1
+R12,Chicken Burger,0
+R12,Chicken Pitta,0
+R12,Chicken Thighs,1
+R12,Chicken Wings,1
+R12,Chicken Wrap,0
+R12,Coleslaw,0
+R12,Corn on the Cob,1
+R12,Creamy Mash,0
+R12,Garlic Bread,0
+R12,Halloumi Burger,0
+R12,Halloumi Sticks,1
+R12,Hummus,0
+R12,Macho Peas,1
+R12,Mixed Leaf Salad,0
+R12,Pastel de Nata,1
+R12,Peri-Peri Chips,1
+R12,Spicy Rice,1
+R12,Veggie Burger,1
+R13,1/4 Chicken,0
+R13,Butterfly Chicken,1
+R13,Chicken Burger,0
+R13,Chicken Pitta,0
+R13,Chicken Thighs,0
+R13,Chicken Wings,1
+R13,Chicken Wrap,1
+R13,Coleslaw,0
+R13,Corn on the Cob,1
+R13,Creamy Mash,0
+R13,Garlic Bread,0
+R13,Halloumi Burger,0
+R13,Halloumi Sticks,1
+R13,Hummus,0
+R13,Macho Peas,0
+R13,Mixed Leaf Salad,0
+R13,Pastel de Nata,0
+R13,Peri-Peri Chips,1
+R13,Spicy Rice,1
+R13,Veggie Burger,1
+R14,1/4 Chicken,0
+R14,Butterfly Chicken,1
+R14,Chicken Burger,1
+R14,Chicken Pitta,1
+R14,Chicken Thighs,1
+R14,Chicken Wings,1
+R14,Chicken Wrap,1
+R14,Coleslaw,0
+R14,Corn on the Cob,1
+R14,Creamy Mash,1
+R14,Garlic Bread,1
+R14,Halloumi Burger,1
+R14,Halloumi Sticks,1
+R14,Hummus,0
+R14,Macho Peas,0
+R14,Mixed Leaf Salad,0
+R14,Pastel de Nata,0
+R14,Peri-Peri Chips,1
+R14,Spicy Rice,0
+R14,Veggie Burger,0
+R15,1/4 Chicken,1
+R15,Butterfly Chicken,1
+R15,Chicken Burger,1
+R15,Chicken Pitta,1
+R15,Chicken Thighs,1
+R15,Chicken Wings,1
+R15,Chicken Wrap,1
+R15,Coleslaw,1
+R15,Corn on the Cob,1
+R15,Creamy Mash,1
+R15,Garlic Bread,0
+R15,Halloumi Burger,1
+R15,Halloumi Sticks,0
+R15,Hummus,1
+R15,Macho Peas,0
+R15,Mixed Leaf Salad,1
+R15,Pastel de Nata,1
+R15,Peri-Peri Chips,1
+R15,Spicy Rice,1
+R15,Veggie Burger,0
+R17,1/4 Chicken,1
+R17,Butterfly Chicken,1
+R17,Chicken Burger,1
+R17,Chicken Pitta,1
+R17,Chicken Thighs,1
+R17,Chicken Wings,1
+R17,Chicken Wrap,1
+R17,Coleslaw,1
+R17,Corn on the Cob,0
+R17,Creamy Mash,0
+R17,Garlic Bread,1
+R17,Halloumi Burger,1
+R17,Halloumi Sticks,0
+R17,Hummus,1
+R17,Macho Peas,1
+R17,Mixed Leaf Salad,0
+R17,Pastel de Nata,1
+R17,Peri-Peri Chips,1
+R17,Spicy Rice,0
+R17,Veggie Burger,1
+R18,1/4 Chicken,1
+R18,Butterfly Chicken,1
+R18,Chicken Burger,0
+R18,Chicken Pitta,0
+R18,Chicken Thighs,1
+R18,Chicken Wings,1
+R18,Chicken Wrap,1
+R18,Coleslaw,0
+R18,Corn on the Cob,1
+R18,Creamy Mash,0
+R18,Garlic Bread,0
+R18,Halloumi Burger,1
+R18,Halloumi Sticks,1
+R18,Hummus,1
+R18,Macho Peas,1
+R18,Mixed Leaf Salad,0
+R18,Pastel de Nata,1
+R18,Peri-Peri Chips,1
+R18,Spicy Rice,0
+R18,Veggie Burger,1
+R19,1/4 Chicken,0
+R19,Butterfly Chicken,0
+R19,Chicken Burger,1
+R19,Chicken Pitta,1
+R19,Chicken Thighs,1
+R19,Chicken Wings,1
+R19,Chicken Wrap,1
+R19,Coleslaw,1
+R19,Corn on the Cob,1
+R19,Creamy Mash,0
+R19,Garlic Bread,0
+R19,Halloumi Burger,1
+R19,Halloumi Sticks,1
+R19,Hummus,1
+R19,Macho Peas,0
+R19,Mixed Leaf Salad,0
+R19,Pastel de Nata,0
+R19,Peri-Peri Chips,0
+R19,Spicy Rice,1
+R19,Veggie Burger,1
+R20,1/4 Chicken,0
+R20,Butterfly Chicken,1
+R20,Chicken Burger,1
+R20,Chicken Pitta,1
+R20,Chicken Thighs,1
+R20,Chicken Wings,1
+R20,Chicken Wrap,1
+R20,Coleslaw,1
+R20,Corn on the Cob,1
+R20,Creamy Mash,0
+R20,Garlic Bread,0
+R20,Halloumi Burger,1
+R20,Halloumi Sticks,1
+R20,Hummus,1
+R20,Macho Peas,1
+R20,Mixed Leaf Salad,0
+R20,Pastel de Nata,1
+R20,Peri-Peri Chips,0
+R20,Spicy Rice,1
+R20,Veggie Burger,1
+R21,1/4 Chicken,1
+R21,Butterfly Chicken,1
+R21,Chicken Burger,1
+R21,Chicken Pitta,1
+R21,Chicken Thighs,1
+R21,Chicken Wings,1
+R21,Chicken Wrap,1
+R21,Coleslaw,1
+R21,Corn on the Cob,1
+R21,Creamy Mash,1
+R21,Garlic Bread,0
+R21,Halloumi Burger,1
+R21,Halloumi Sticks,1
+R21,Hummus,1
+R21,Macho Peas,1
+R21,Mixed Leaf Salad,0
+R21,Pastel de Nata,1
+R21,Peri-Peri Chips,1
+R21,Spicy Rice,1
+R21,Veggie Burger,1
+R22,1/4 Chicken,0
+R22,Butterfly Chicken,0
+R22,Chicken Burger,0
+R22,Chicken Pitta,1
+R22,Chicken Thighs,1
+R22,Chicken Wings,1
+R22,Chicken Wrap,1
+R22,Coleslaw,0
+R22,Corn on the Cob,1
+R22,Creamy Mash,1
+R22,Garlic Bread,0
+R22,Halloumi Burger,1
+R22,Halloumi Sticks,1
+R22,Hummus,1
+R22,Macho Peas,1
+R22,Mixed Leaf Salad,0
+R22,Pastel de Nata,1
+R22,Peri-Peri Chips,0
+R22,Spicy Rice,1
+R22,Veggie Burger,1
+R23,1/4 Chicken,1
+R23,Butterfly Chicken,1
+R23,Chicken Burger,0
+R23,Chicken Pitta,0
+R23,Chicken Thighs,1
+R23,Chicken Wings,1
+R23,Chicken Wrap,1
+R23,Coleslaw,0
+R23,Corn on the Cob,1
+R23,Creamy Mash,0
+R23,Garlic Bread,1
+R23,Halloumi Burger,0
+R23,Halloumi Sticks,1
+R23,Hummus,1
+R23,Macho Peas,0
+R23,Mixed Leaf Salad,0
+R23,Pastel de Nata,1
+R23,Peri-Peri Chips,1
+R23,Spicy Rice,0
+R23,Veggie Burger,1
+R24,1/4 Chicken,0
+R24,Butterfly Chicken,1
+R24,Chicken Burger,0
+R24,Chicken Pitta,1
+R24,Chicken Thighs,0
+R24,Chicken Wings,0
+R24,Chicken Wrap,1
+R24,Coleslaw,0
+R24,Corn on the Cob,1
+R24,Creamy Mash,1
+R24,Garlic Bread,0
+R24,Halloumi Burger,0
+R24,Halloumi Sticks,0
+R24,Hummus,1
+R24,Macho Peas,0
+R24,Mixed Leaf Salad,1
+R24,Pastel de Nata,1
+R24,Peri-Peri Chips,1
+R24,Spicy Rice,1
+R24,Veggie Burger,1
+R25,1/4 Chicken,0
+R25,Butterfly Chicken,1
+R25,Chicken Burger,1
+R25,Chicken Pitta,0
+R25,Chicken Thighs,0
+R25,Chicken Wings,0
+R25,Chicken Wrap,1
+R25,Coleslaw,0
+R25,Corn on the Cob,0
+R25,Creamy Mash,0
+R25,Garlic Bread,1
+R25,Halloumi Burger,0
+R25,Halloumi Sticks,1
+R25,Hummus,0
+R25,Macho Peas,0
+R25,Mixed Leaf Salad,0
+R25,Pastel de Nata,1
+R25,Peri-Peri Chips,0
+R25,Spicy Rice,0
+R25,Veggie Burger,1
+R26,1/4 Chicken,0
+R26,Butterfly Chicken,1
+R26,Chicken Burger,0
+R26,Chicken Pitta,1
+R26,Chicken Thighs,1
+R26,Chicken Wings,0
+R26,Chicken Wrap,1
+R26,Coleslaw,0
+R26,Corn on the Cob,0
+R26,Creamy Mash,1
+R26,Garlic Bread,0
+R26,Halloumi Burger,1
+R26,Halloumi Sticks,1
+R26,Hummus,1
+R26,Macho Peas,0
+R26,Mixed Leaf Salad,0
+R26,Pastel de Nata,0
+R26,Peri-Peri Chips,1
+R26,Spicy Rice,0
+R26,Veggie Burger,1
+R27,1/4 Chicken,1
+R27,Butterfly Chicken,1
+R27,Chicken Burger,1
+R27,Chicken Pitta,0
+R27,Chicken Thighs,1
+R27,Chicken Wings,1
+R27,Chicken Wrap,1
+R27,Coleslaw,0
+R27,Corn on the Cob,1
+R27,Creamy Mash,0
+R27,Garlic Bread,1
+R27,Halloumi Burger,1
+R27,Halloumi Sticks,0
+R27,Hummus,1
+R27,Macho Peas,0
+R27,Mixed Leaf Salad,0
+R27,Pastel de Nata,1
+R27,Peri-Peri Chips,1
+R27,Spicy Rice,0
+R27,Veggie Burger,1
+R28,1/4 Chicken,0
+R28,Butterfly Chicken,1
+R28,Chicken Burger,0
+R28,Chicken Pitta,1
+R28,Chicken Thighs,1
+R28,Chicken Wings,0
+R28,Chicken Wrap,1
+R28,Coleslaw,1
+R28,Corn on the Cob,1
+R28,Creamy Mash,0
+R28,Garlic Bread,1
+R28,Halloumi Burger,1
+R28,Halloumi Sticks,0
+R28,Hummus,1
+R28,Macho Peas,0
+R28,Mixed Leaf Salad,0
+R28,Pastel de Nata,1
+R28,Peri-Peri Chips,0
+R28,Spicy Rice,0
+R28,Veggie Burger,0
+R29,1/4 Chicken,1
+R29,Butterfly Chicken,1
+R29,Chicken Burger,0
+R29,Chicken Pitta,1
+R29,Chicken Thighs,1
+R29,Chicken Wings,1
+R29,Chicken Wrap,1
+R29,Coleslaw,1
+R29,Corn on the Cob,1
+R29,Creamy Mash,0
+R29,Garlic Bread,0
+R29,Halloumi Burger,1
+R29,Halloumi Sticks,1
+R29,Hummus,1
+R29,Macho Peas,0
+R29,Mixed Leaf Salad,1
+R29,Pastel de Nata,0
+R29,Peri-Peri Chips,0
+R29,Spicy Rice,1
+R29,Veggie Burger,1
+R30,1/4 Chicken,0
+R30,Butterfly Chicken,1
+R30,Chicken Burger,0
+R30,Chicken Pitta,0
+R30,Chicken Thighs,1
+R30,Chicken Wings,0
+R30,Chicken Wrap,1
+R30,Coleslaw,0
+R30,Corn on the Cob,1
+R30,Creamy Mash,0
+R30,Garlic Bread,0
+R30,Halloumi Burger,0
+R30,Halloumi Sticks,1
+R30,Hummus,1
+R30,Macho Peas,0
+R30,Mixed Leaf Salad,0
+R30,Pastel de Nata,1
+R30,Peri-Peri Chips,1
+R30,Spicy Rice,1
+R30,Veggie Burger,1
+R31,1/4 Chicken,0
+R31,Butterfly Chicken,1
+R31,Chicken Burger,1
+R31,Chicken Pitta,0
+R31,Chicken Thighs,0
+R31,Chicken Wings,1
+R31,Chicken Wrap,1
+R31,Coleslaw,1
+R31,Corn on the Cob,1
+R31,Creamy Mash,1
+R31,Garlic Bread,0
+R31,Halloumi Burger,1
+R31,Halloumi Sticks,0
+R31,Hummus,1
+R31,Macho Peas,0
+R31,Mixed Leaf Salad,0
+R31,Pastel de Nata,1
+R31,Peri-Peri Chips,1
+R31,Spicy Rice,1
+R31,Veggie Burger,1
+R32,1/4 Chicken,0
+R32,Butterfly Chicken,1
+R32,Chicken Burger,0
+R32,Chicken Pitta,1
+R32,Chicken Thighs,1
+R32,Chicken Wings,0
+R32,Chicken Wrap,1
+R32,Coleslaw,0
+R32,Corn on the Cob,1
+R32,Creamy Mash,0
+R32,Garlic Bread,0
+R32,Halloumi Burger,1
+R32,Halloumi Sticks,0
+R32,Hummus,1
+R32,Macho Peas,0
+R32,Mixed Leaf Salad,1
+R32,Pastel de Nata,1
+R32,Peri-Peri Chips,1
+R32,Spicy Rice,1
+R32,Veggie Burger,0
+R33,1/4 Chicken,0
+R33,Butterfly Chicken,1
+R33,Chicken Burger,1
+R33,Chicken Pitta,0
+R33,Chicken Thighs,1
+R33,Chicken Wings,0
+R33,Chicken Wrap,1
+R33,Coleslaw,0
+R33,Corn on the Cob,1
+R33,Creamy Mash,0
+R33,Garlic Bread,0
+R33,Halloumi Burger,1
+R33,Halloumi Sticks,0
+R33,Hummus,1
+R33,Macho Peas,0
+R33,Mixed Leaf Salad,0
+R33,Pastel de Nata,1
+R33,Peri-Peri Chips,1
+R33,Spicy Rice,1
+R33,Veggie Burger,1
+R34,1/4 Chicken,0
+R34,Butterfly Chicken,1
+R34,Chicken Burger,0
+R34,Chicken Pitta,0
+R34,Chicken Thighs,0
+R34,Chicken Wings,1
+R34,Chicken Wrap,1
+R34,Coleslaw,0
+R34,Corn on the Cob,1
+R34,Creamy Mash,0
+R34,Garlic Bread,0
+R34,Halloumi Burger,1
+R34,Halloumi Sticks,0
+R34,Hummus,1
+R34,Macho Peas,0
+R34,Mixed Leaf Salad,1
+R34,Pastel de Nata,1
+R34,Peri-Peri Chips,1
+R34,Spicy Rice,1
+R34,Veggie Burger,1
+R35,1/4 Chicken,0
+R35,Butterfly Chicken,1
+R35,Chicken Burger,0
+R35,Chicken Pitta,1
+R35,Chicken Thighs,0
+R35,Chicken Wings,0
+R35,Chicken Wrap,1
+R35,Coleslaw,0
+R35,Corn on the Cob,1
+R35,Creamy Mash,0
+R35,Garlic Bread,1
+R35,Halloumi Burger,0
+R35,Halloumi Sticks,0
+R35,Hummus,0
+R35,Macho Peas,0
+R35,Mixed Leaf Salad,0
+R35,Pastel de Nata,1
+R35,Peri-Peri Chips,1
+R35,Spicy Rice,0
+R35,Veggie Burger,1
+R36,1/4 Chicken,1
+R36,Butterfly Chicken,1
+R36,Chicken Burger,0
+R36,Chicken Pitta,1
+R36,Chicken Thighs,0
+R36,Chicken Wings,1
+R36,Chicken Wrap,1
+R36,Coleslaw,1
+R36,Corn on the Cob,1
+R36,Creamy Mash,0
+R36,Garlic Bread,0
+R36,Halloumi Burger,1
+R36,Halloumi Sticks,0
+R36,Hummus,1
+R36,Macho Peas,0
+R36,Mixed Leaf Salad,0
+R36,Pastel de Nata,1
+R36,Peri-Peri Chips,1
+R36,Spicy Rice,0
+R36,Veggie Burger,1
+R37,1/4 Chicken,1
+R37,Butterfly Chicken,1
+R37,Chicken Burger,0
+R37,Chicken Pitta,0
+R37,Chicken Thighs,0
+R37,Chicken Wings,1
+R37,Chicken Wrap,1
+R37,Coleslaw,1
+R37,Corn on the Cob,1
+R37,Creamy Mash,0
+R37,Garlic Bread,0
+R37,Halloumi Burger,1
+R37,Halloumi Sticks,0
+R37,Hummus,0
+R37,Macho Peas,0
+R37,Mixed Leaf Salad,0
+R37,Pastel de Nata,1
+R37,Peri-Peri Chips,1
+R37,Spicy Rice,0
+R37,Veggie Burger,0
+R39,1/4 Chicken,1
+R39,Butterfly Chicken,1
+R39,Chicken Burger,0
+R39,Chicken Pitta,1
+R39,Chicken Thighs,1
+R39,Chicken Wings,1
+R39,Chicken Wrap,1
+R39,Coleslaw,1
+R39,Corn on the Cob,1
+R39,Creamy Mash,0
+R39,Garlic Bread,0
+R39,Halloumi Burger,1
+R39,Halloumi Sticks,1
+R39,Hummus,1
+R39,Macho Peas,0
+R39,Mixed Leaf Salad,0
+R39,Pastel de Nata,1
+R39,Peri-Peri Chips,1
+R39,Spicy Rice,1
+R39,Veggie Burger,1
+R40,1/4 Chicken,0
+R40,Butterfly Chicken,1
+R40,Chicken Burger,0
+R40,Chicken Pitta,1
+R40,Chicken Thighs,0
+R40,Chicken Wings,1
+R40,Chicken Wrap,0
+R40,Coleslaw,0
+R40,Corn on the Cob,1
+R40,Creamy Mash,0
+R40,Garlic Bread,0
+R40,Halloumi Burger,1
+R40,Halloumi Sticks,0
+R40,Hummus,1
+R40,Macho Peas,0
+R40,Mixed Leaf Salad,0
+R40,Pastel de Nata,1
+R40,Peri-Peri Chips,1
+R40,Spicy Rice,1
+R40,Veggie Burger,1
+R41,1/4 Chicken,1
+R41,Butterfly Chicken,1
+R41,Chicken Burger,0
+R41,Chicken Pitta,1
+R41,Chicken Thighs,0
+R41,Chicken Wings,0
+R41,Chicken Wrap,0
+R41,Coleslaw,0
+R41,Corn on the Cob,1
+R41,Creamy Mash,0
+R41,Garlic Bread,0
+R41,Halloumi Burger,0
+R41,Halloumi Sticks,1
+R41,Hummus,0
+R41,Macho Peas,0
+R41,Mixed Leaf Salad,0
+R41,Pastel de Nata,0
+R41,Peri-Peri Chips,1
+R41,Spicy Rice,0
+R41,Veggie Burger,1
+R43,1/4 Chicken,0
+R43,Butterfly Chicken,1
+R43,Chicken Burger,0
+R43,Chicken Pitta,1
+R43,Chicken Thighs,1
+R43,Chicken Wings,1
+R43,Chicken Wrap,1
+R43,Coleslaw,1
+R43,Corn on the Cob,1
+R43,Creamy Mash,0
+R43,Garlic Bread,0
+R43,Halloumi Burger,1
+R43,Halloumi Sticks,0
+R43,Hummus,1
+R43,Macho Peas,1
+R43,Mixed Leaf Salad,0
+R43,Pastel de Nata,0
+R43,Peri-Peri Chips,1
+R43,Spicy Rice,0
+R43,Veggie Burger,1
+R44,1/4 Chicken,1
+R44,Butterfly Chicken,1
+R44,Chicken Burger,0
+R44,Chicken Pitta,1
+R44,Chicken Thighs,1
+R44,Chicken Wings,0
+R44,Chicken Wrap,1
+R44,Coleslaw,0
+R44,Corn on the Cob,1
+R44,Creamy Mash,1
+R44,Garlic Bread,0
+R44,Halloumi Burger,0
+R44,Halloumi Sticks,1
+R44,Hummus,1
+R44,Macho Peas,0
+R44,Mixed Leaf Salad,0
+R44,Pastel de Nata,1
+R44,Peri-Peri Chips,1
+R44,Spicy Rice,0
+R44,Veggie Burger,1
+R46,1/4 Chicken,1
+R46,Butterfly Chicken,1
+R46,Chicken Burger,0
+R46,Chicken Pitta,0
+R46,Chicken Thighs,1
+R46,Chicken Wings,1
+R46,Chicken Wrap,1
+R46,Coleslaw,1
+R46,Corn on the Cob,1
+R46,Creamy Mash,1
+R46,Garlic Bread,0
+R46,Halloumi Burger,1
+R46,Halloumi Sticks,0
+R46,Hummus,0
+R46,Macho Peas,0
+R46,Mixed Leaf Salad,0
+R46,Pastel de Nata,1
+R46,Peri-Peri Chips,1
+R46,Spicy Rice,1
+R46,Veggie Burger,1
+R47,1/4 Chicken,0
+R47,Butterfly Chicken,1
+R47,Chicken Burger,0
+R47,Chicken Pitta,1
+R47,Chicken Thighs,1
+R47,Chicken Wings,1
+R47,Chicken Wrap,1
+R47,Coleslaw,1
+R47,Corn on the Cob,1
+R47,Creamy Mash,0
+R47,Garlic Bread,1
+R47,Halloumi Burger,1
+R47,Halloumi Sticks,1
+R47,Hummus,1
+R47,Macho Peas,0
+R47,Mixed Leaf Salad,1
+R47,Pastel de Nata,1
+R47,Peri-Peri Chips,0
+R47,Spicy Rice,1
+R47,Veggie Burger,1
+R48,1/4 Chicken,0
+R48,Butterfly Chicken,1
+R48,Chicken Burger,1
+R48,Chicken Pitta,1
+R48,Chicken Thighs,1
+R48,Chicken Wings,1
+R48,Chicken Wrap,0
+R48,Coleslaw,1
+R48,Corn on the Cob,0
+R48,Creamy Mash,1
+R48,Garlic Bread,0
+R48,Halloumi Burger,1
+R48,Halloumi Sticks,0
+R48,Hummus,1
+R48,Macho Peas,0
+R48,Mixed Leaf Salad,0
+R48,Pastel de Nata,1
+R48,Peri-Peri Chips,1
+R48,Spicy Rice,0
+R48,Veggie Burger,1
+R49,1/4 Chicken,1
+R49,Butterfly Chicken,1
+R49,Chicken Burger,0
+R49,Chicken Pitta,1
+R49,Chicken Thighs,1
+R49,Chicken Wings,0
+R49,Chicken Wrap,1
+R49,Coleslaw,1
+R49,Corn on the Cob,1
+R49,Creamy Mash,0
+R49,Garlic Bread,0
+R49,Halloumi Burger,0
+R49,Halloumi Sticks,1
+R49,Hummus,0
+R49,Macho Peas,1
+R49,Mixed Leaf Salad,0
+R49,Pastel de Nata,1
+R49,Peri-Peri Chips,1
+R49,Spicy Rice,1
+R49,Veggie Burger,1
+R50,1/4 Chicken,1
+R50,Butterfly Chicken,1
+R50,Chicken Burger,0
+R50,Chicken Pitta,0
+R50,Chicken Thighs,0
+R50,Chicken Wings,0
+R50,Chicken Wrap,1
+R50,Coleslaw,1
+R50,Corn on the Cob,1
+R50,Creamy Mash,1
+R50,Garlic Bread,0
+R50,Halloumi Burger,0
+R50,Halloumi Sticks,0
+R50,Hummus,1
+R50,Macho Peas,0
+R50,Mixed Leaf Salad,0
+R50,Pastel de Nata,1
+R50,Peri-Peri Chips,0
+R50,Spicy Rice,0
+R50,Veggie Burger,1
+R51,1/4 Chicken,0
+R51,Butterfly Chicken,1
+R51,Chicken Burger,0
+R51,Chicken Pitta,0
+R51,Chicken Thighs,0
+R51,Chicken Wings,1
+R51,Chicken Wrap,1
+R51,Coleslaw,0
+R51,Corn on the Cob,1
+R51,Creamy Mash,0
+R51,Garlic Bread,0
+R51,Halloumi Burger,1
+R51,Halloumi Sticks,1
+R51,Hummus,1
+R51,Macho Peas,1
+R51,Mixed Leaf Salad,0
+R51,Pastel de Nata,0
+R51,Peri-Peri Chips,1
+R51,Spicy Rice,0
+R51,Veggie Burger,1
+R52,1/4 Chicken,1
+R52,Butterfly Chicken,0
+R52,Chicken Burger,0
+R52,Chicken Pitta,0
+R52,Chicken Thighs,0
+R52,Chicken Wings,0
+R52,Chicken Wrap,0
+R52,Coleslaw,1
+R52,Corn on the Cob,1
+R52,Creamy Mash,0
+R52,Garlic Bread,1
+R52,Halloumi Burger,1
+R52,Halloumi Sticks,0
+R52,Hummus,1
+R52,Macho Peas,0
+R52,Mixed Leaf Salad,1
+R52,Pastel de Nata,1
+R52,Peri-Peri Chips,1
+R52,Spicy Rice,1
+R52,Veggie Burger,1
+R53,1/4 Chicken,0
+R53,Butterfly Chicken,1
+R53,Chicken Burger,0
+R53,Chicken Pitta,0
+R53,Chicken Thighs,0
+R53,Chicken Wings,1
+R53,Chicken Wrap,1
+R53,Coleslaw,1
+R53,Corn on the Cob,1
+R53,Creamy Mash,1
+R53,Garlic Bread,0
+R53,Halloumi Burger,0
+R53,Halloumi Sticks,0
+R53,Hummus,0
+R53,Macho Peas,0
+R53,Mixed Leaf Salad,0
+R53,Pastel de Nata,1
+R53,Peri-Peri Chips,1
+R53,Spicy Rice,1
+R53,Veggie Burger,1
+R54,1/4 Chicken,1
+R54,Butterfly Chicken,1
+R54,Chicken Burger,0
+R54,Chicken Pitta,1
+R54,Chicken Thighs,1
+R54,Chicken Wings,1
+R54,Chicken Wrap,1
+R54,Coleslaw,0
+R54,Corn on the Cob,1
+R54,Creamy Mash,0
+R54,Garlic Bread,0
+R54,Halloumi Burger,1
+R54,Halloumi Sticks,0
+R54,Hummus,1
+R54,Macho Peas,1
+R54,Mixed Leaf Salad,0
+R54,Pastel de Nata,1
+R54,Peri-Peri Chips,1
+R54,Spicy Rice,0
+R54,Veggie Burger,1
+R55,1/4 Chicken,0
+R55,Butterfly Chicken,1
+R55,Chicken Burger,0
+R55,Chicken Pitta,0
+R55,Chicken Thighs,0
+R55,Chicken Wings,0
+R55,Chicken Wrap,1
+R55,Coleslaw,1
+R55,Corn on the Cob,0
+R55,Creamy Mash,0
+R55,Garlic Bread,0
+R55,Halloumi Burger,1
+R55,Halloumi Sticks,0
+R55,Hummus,1
+R55,Macho Peas,0
+R55,Mixed Leaf Salad,0
+R55,Pastel de Nata,1
+R55,Peri-Peri Chips,0
+R55,Spicy Rice,1
+R55,Veggie Burger,1
+R56,1/4 Chicken,1
+R56,Butterfly Chicken,0
+R56,Chicken Burger,0
+R56,Chicken Pitta,1
+R56,Chicken Thighs,1
+R56,Chicken Wings,1
+R56,Chicken Wrap,1
+R56,Coleslaw,1
+R56,Corn on the Cob,1
+R56,Creamy Mash,1
+R56,Garlic Bread,0
+R56,Halloumi Burger,1
+R56,Halloumi Sticks,1
+R56,Hummus,1
+R56,Macho Peas,0
+R56,Mixed Leaf Salad,0
+R56,Pastel de Nata,0
+R56,Peri-Peri Chips,1
+R56,Spicy Rice,1
+R56,Veggie Burger,1
+R57,1/4 Chicken,1
+R57,Butterfly Chicken,1
+R57,Chicken Burger,0
+R57,Chicken Pitta,1
+R57,Chicken Thighs,1
+R57,Chicken Wings,1
+R57,Chicken Wrap,0
+R57,Coleslaw,0
+R57,Corn on the Cob,1
+R57,Creamy Mash,0
+R57,Garlic Bread,0
+R57,Halloumi Burger,1
+R57,Halloumi Sticks,0
+R57,Hummus,0
+R57,Macho Peas,0
+R57,Mixed Leaf Salad,0
+R57,Pastel de Nata,1
+R57,Peri-Peri Chips,1
+R57,Spicy Rice,1
+R57,Veggie Burger,1
+R58,1/4 Chicken,1
+R58,Butterfly Chicken,1
+R58,Chicken Burger,0
+R58,Chicken Pitta,1
+R58,Chicken Thighs,1
+R58,Chicken Wings,1
+R58,Chicken Wrap,1
+R58,Coleslaw,1
+R58,Corn on the Cob,1
+R58,Creamy Mash,1
+R58,Garlic Bread,0
+R58,Halloumi Burger,0
+R58,Halloumi Sticks,0
+R58,Hummus,0
+R58,Macho Peas,0
+R58,Mixed Leaf Salad,0
+R58,Pastel de Nata,1
+R58,Peri-Peri Chips,1
+R58,Spicy Rice,1
+R58,Veggie Burger,1
+R59,1/4 Chicken,0
+R59,Butterfly Chicken,1
+R59,Chicken Burger,1
+R59,Chicken Pitta,0
+R59,Chicken Thighs,1
+R59,Chicken Wings,1
+R59,Chicken Wrap,1
+R59,Coleslaw,1
+R59,Corn on the Cob,1
+R59,Creamy Mash,1
+R59,Garlic Bread,1
+R59,Halloumi Burger,1
+R59,Halloumi Sticks,1
+R59,Hummus,1
+R59,Macho Peas,0
+R59,Mixed Leaf Salad,1
+R59,Pastel de Nata,1
+R59,Peri-Peri Chips,1
+R59,Spicy Rice,1
+R59,Veggie Burger,1
+R60,1/4 Chicken,1
+R60,Butterfly Chicken,1
+R60,Chicken Burger,0
+R60,Chicken Pitta,0
+R60,Chicken Thighs,1
+R60,Chicken Wings,1
+R60,Chicken Wrap,1
+R60,Coleslaw,1
+R60,Corn on the Cob,1
+R60,Creamy Mash,1
+R60,Garlic Bread,0
+R60,Halloumi Burger,0
+R60,Halloumi Sticks,1
+R60,Hummus,1
+R60,Macho Peas,0
+R60,Mixed Leaf Salad,1
+R60,Pastel de Nata,1
+R60,Peri-Peri Chips,1
+R60,Spicy Rice,1
+R60,Veggie Burger,1
+R61,1/4 Chicken,0
+R61,Butterfly Chicken,1
+R61,Chicken Burger,0
+R61,Chicken Pitta,1
+R61,Chicken Thighs,1
+R61,Chicken Wings,0
+R61,Chicken Wrap,1
+R61,Coleslaw,1
+R61,Corn on the Cob,0
+R61,Creamy Mash,0
+R61,Garlic Bread,0
+R61,Halloumi Burger,1
+R61,Halloumi Sticks,0
+R61,Hummus,1
+R61,Macho Peas,0
+R61,Mixed Leaf Salad,0
+R61,Pastel de Nata,1
+R61,Peri-Peri Chips,1
+R61,Spicy Rice,1
+R61,Veggie Burger,1
+R62,1/4 Chicken,1
+R62,Butterfly Chicken,1
+R62,Chicken Burger,0
+R62,Chicken Pitta,1
+R62,Chicken Thighs,1
+R62,Chicken Wings,1
+R62,Chicken Wrap,1
+R62,Coleslaw,0
+R62,Corn on the Cob,1
+R62,Creamy Mash,0
+R62,Garlic Bread,0
+R62,Halloumi Burger,1
+R62,Halloumi Sticks,0
+R62,Hummus,1
+R62,Macho Peas,0
+R62,Mixed Leaf Salad,0
+R62,Pastel de Nata,1
+R62,Peri-Peri Chips,0
+R62,Spicy Rice,1
+R62,Veggie Burger,1
+R63,1/4 Chicken,0
+R63,Butterfly Chicken,1
+R63,Chicken Burger,1
+R63,Chicken Pitta,1
+R63,Chicken Thighs,0
+R63,Chicken Wings,1
+R63,Chicken Wrap,1
+R63,Coleslaw,1
+R63,Corn on the Cob,1
+R63,Creamy Mash,0
+R63,Garlic Bread,0
+R63,Halloumi Burger,1
+R63,Halloumi Sticks,1
+R63,Hummus,0
+R63,Macho Peas,0
+R63,Mixed Leaf Salad,1
+R63,Pastel de Nata,0
+R63,Peri-Peri Chips,1
+R63,Spicy Rice,1
+R63,Veggie Burger,1
+R64,1/4 Chicken,1
+R64,Butterfly Chicken,1
+R64,Chicken Burger,1
+R64,Chicken Pitta,1
+R64,Chicken Thighs,1
+R64,Chicken Wings,0
+R64,Chicken Wrap,1
+R64,Coleslaw,0
+R64,Corn on the Cob,1
+R64,Creamy Mash,0
+R64,Garlic Bread,0
+R64,Halloumi Burger,1
+R64,Halloumi Sticks,0
+R64,Hummus,0
+R64,Macho Peas,0
+R64,Mixed Leaf Salad,0
+R64,Pastel de Nata,1
+R64,Peri-Peri Chips,0
+R64,Spicy Rice,1
+R64,Veggie Burger,0
+R65,1/4 Chicken,0
+R65,Butterfly Chicken,1
+R65,Chicken Burger,0
+R65,Chicken Pitta,0
+R65,Chicken Thighs,0
+R65,Chicken Wings,1
+R65,Chicken Wrap,1
+R65,Coleslaw,0
+R65,Corn on the Cob,1
+R65,Creamy Mash,1
+R65,Garlic Bread,0
+R65,Halloumi Burger,1
+R65,Halloumi Sticks,1
+R65,Hummus,1
+R65,Macho Peas,1
+R65,Mixed Leaf Salad,0
+R65,Pastel de Nata,1
+R65,Peri-Peri Chips,0
+R65,Spicy Rice,0
+R65,Veggie Burger,1
+R66,1/4 Chicken,1
+R66,Butterfly Chicken,1
+R66,Chicken Burger,1
+R66,Chicken Pitta,1
+R66,Chicken Thighs,1
+R66,Chicken Wings,1
+R66,Chicken Wrap,1
+R66,Coleslaw,0
+R66,Corn on the Cob,0
+R66,Creamy Mash,1
+R66,Garlic Bread,0
+R66,Halloumi Burger,1
+R66,Halloumi Sticks,0
+R66,Hummus,1
+R66,Macho Peas,0
+R66,Mixed Leaf Salad,1
+R66,Pastel de Nata,1
+R66,Peri-Peri Chips,1
+R66,Spicy Rice,1
+R66,Veggie Burger,0
+R67,1/4 Chicken,1
+R67,Butterfly Chicken,1
+R67,Chicken Burger,0
+R67,Chicken Pitta,0
+R67,Chicken Thighs,1
+R67,Chicken Wings,1
+R67,Chicken Wrap,0
+R67,Coleslaw,1
+R67,Corn on the Cob,1
+R67,Creamy Mash,0
+R67,Garlic Bread,0
+R67,Halloumi Burger,1
+R67,Halloumi Sticks,0
+R67,Hummus,1
+R67,Macho Peas,0
+R67,Mixed Leaf Salad,0
+R67,Pastel de Nata,0
+R67,Peri-Peri Chips,1
+R67,Spicy Rice,0
+R67,Veggie Burger,1
+R68,1/4 Chicken,0
+R68,Butterfly Chicken,1
+R68,Chicken Burger,0
+R68,Chicken Pitta,1
+R68,Chicken Thighs,0
+R68,Chicken Wings,1
+R68,Chicken Wrap,1
+R68,Coleslaw,0
+R68,Corn on the Cob,1
+R68,Creamy Mash,0
+R68,Garlic Bread,0
+R68,Halloumi Burger,1
+R68,Halloumi Sticks,1
+R68,Hummus,0
+R68,Macho Peas,0
+R68,Mixed Leaf Salad,0
+R68,Pastel de Nata,1
+R68,Peri-Peri Chips,0
+R68,Spicy Rice,1
+R68,Veggie Burger,1
+R69,1/4 Chicken,1
+R69,Butterfly Chicken,1
+R69,Chicken Burger,0
+R69,Chicken Pitta,1
+R69,Chicken Thighs,0
+R69,Chicken Wings,1
+R69,Chicken Wrap,1
+R69,Coleslaw,0
+R69,Corn on the Cob,0
+R69,Creamy Mash,1
+R69,Garlic Bread,0
+R69,Halloumi Burger,1
+R69,Halloumi Sticks,1
+R69,Hummus,1
+R69,Macho Peas,1
+R69,Mixed Leaf Salad,0
+R69,Pastel de Nata,1
+R69,Peri-Peri Chips,0
+R69,Spicy Rice,0
+R69,Veggie Burger,1
+R70,1/4 Chicken,1
+R70,Butterfly Chicken,1
+R70,Chicken Burger,0
+R70,Chicken Pitta,0
+R70,Chicken Thighs,0
+R70,Chicken Wings,1
+R70,Chicken Wrap,1
+R70,Coleslaw,1
+R70,Corn on the Cob,1
+R70,Creamy Mash,1
+R70,Garlic Bread,0
+R70,Halloumi Burger,1
+R70,Halloumi Sticks,1
+R70,Hummus,1
+R70,Macho Peas,0
+R70,Mixed Leaf Salad,1
+R70,Pastel de Nata,1
+R70,Peri-Peri Chips,1
+R70,Spicy Rice,1
+R70,Veggie Burger,1
+R71,1/4 Chicken,1
+R71,Butterfly Chicken,1
+R71,Chicken Burger,0
+R71,Chicken Pitta,1
+R71,Chicken Thighs,0
+R71,Chicken Wings,0
+R71,Chicken Wrap,0
+R71,Coleslaw,0
+R71,Corn on the Cob,1
+R71,Creamy Mash,0
+R71,Garlic Bread,0
+R71,Halloumi Burger,0
+R71,Halloumi Sticks,0
+R71,Hummus,0
+R71,Macho Peas,0
+R71,Mixed Leaf Salad,0
+R71,Pastel de Nata,0
+R71,Peri-Peri Chips,1
+R71,Spicy Rice,0
+R71,Veggie Burger,0
+R72,1/4 Chicken,0
+R72,Butterfly Chicken,0
+R72,Chicken Burger,0
+R72,Chicken Pitta,1
+R72,Chicken Thighs,1
+R72,Chicken Wings,0
+R72,Chicken Wrap,0
+R72,Coleslaw,0
+R72,Corn on the Cob,1
+R72,Creamy Mash,0
+R72,Garlic Bread,0
+R72,Halloumi Burger,1
+R72,Halloumi Sticks,1
+R72,Hummus,1
+R72,Macho Peas,0
+R72,Mixed Leaf Salad,0
+R72,Pastel de Nata,1
+R72,Peri-Peri Chips,0
+R72,Spicy Rice,0
+R72,Veggie Burger,0
+R73,1/4 Chicken,0
+R73,Butterfly Chicken,1
+R73,Chicken Burger,0
+R73,Chicken Pitta,1
+R73,Chicken Thighs,1
+R73,Chicken Wings,1
+R73,Chicken Wrap,1
+R73,Coleslaw,0
+R73,Corn on the Cob,1
+R73,Creamy Mash,0
+R73,Garlic Bread,0
+R73,Halloumi Burger,1
+R73,Halloumi Sticks,1
+R73,Hummus,1
+R73,Macho Peas,0
+R73,Mixed Leaf Salad,0
+R73,Pastel de Nata,0
+R73,Peri-Peri Chips,0
+R73,Spicy Rice,0
+R73,Veggie Burger,1
+R74,1/4 Chicken,1
+R74,Butterfly Chicken,1
+R74,Chicken Burger,1
+R74,Chicken Pitta,0
+R74,Chicken Thighs,1
+R74,Chicken Wings,1
+R74,Chicken Wrap,1
+R74,Coleslaw,1
+R74,Corn on the Cob,1
+R74,Creamy Mash,0
+R74,Garlic Bread,0
+R74,Halloumi Burger,1
+R74,Halloumi Sticks,0
+R74,Hummus,1
+R74,Macho Peas,1
+R74,Mixed Leaf Salad,0
+R74,Pastel de Nata,1
+R74,Peri-Peri Chips,0
+R74,Spicy Rice,1
+R74,Veggie Burger,1
+R75,1/4 Chicken,0
+R75,Butterfly Chicken,1
+R75,Chicken Burger,0
+R75,Chicken Pitta,1
+R75,Chicken Thighs,0
+R75,Chicken Wings,0
+R75,Chicken Wrap,1
+R75,Coleslaw,0
+R75,Corn on the Cob,0
+R75,Creamy Mash,0
+R75,Garlic Bread,0
+R75,Halloumi Burger,1
+R75,Halloumi Sticks,1
+R75,Hummus,0
+R75,Macho Peas,0
+R75,Mixed Leaf Salad,0
+R75,Pastel de Nata,1
+R75,Peri-Peri Chips,1
+R75,Spicy Rice,0
+R75,Veggie Burger,1
+R76,1/4 Chicken,1
+R76,Butterfly Chicken,1
+R76,Chicken Burger,0
+R76,Chicken Pitta,0
+R76,Chicken Thighs,1
+R76,Chicken Wings,1
+R76,Chicken Wrap,1
+R76,Coleslaw,0
+R76,Corn on the Cob,1
+R76,Creamy Mash,0
+R76,Garlic Bread,0
+R76,Halloumi Burger,1
+R76,Halloumi Sticks,1
+R76,Hummus,0
+R76,Macho Peas,0
+R76,Mixed Leaf Salad,1
+R76,Pastel de Nata,1
+R76,Peri-Peri Chips,1
+R76,Spicy Rice,0
+R76,Veggie Burger,1
+R77,1/4 Chicken,0
+R77,Butterfly Chicken,1
+R77,Chicken Burger,1
+R77,Chicken Pitta,0
+R77,Chicken Thighs,1
+R77,Chicken Wings,0
+R77,Chicken Wrap,1
+R77,Coleslaw,1
+R77,Corn on the Cob,1
+R77,Creamy Mash,1
+R77,Garlic Bread,0
+R77,Halloumi Burger,0
+R77,Halloumi Sticks,1
+R77,Hummus,0
+R77,Macho Peas,1
+R77,Mixed Leaf Salad,0
+R77,Pastel de Nata,1
+R77,Peri-Peri Chips,1
+R77,Spicy Rice,1
+R77,Veggie Burger,1
+R78,1/4 Chicken,0
+R78,Butterfly Chicken,1
+R78,Chicken Burger,1
+R78,Chicken Pitta,0
+R78,Chicken Thighs,1
+R78,Chicken Wings,0
+R78,Chicken Wrap,0
+R78,Coleslaw,0
+R78,Corn on the Cob,0
+R78,Creamy Mash,0
+R78,Garlic Bread,0
+R78,Halloumi Burger,1
+R78,Halloumi Sticks,1
+R78,Hummus,0
+R78,Macho Peas,0
+R78,Mixed Leaf Salad,0
+R78,Pastel de Nata,1
+R78,Peri-Peri Chips,0
+R78,Spicy Rice,0
+R78,Veggie Burger,1
+R79,1/4 Chicken,0
+R79,Butterfly Chicken,1
+R79,Chicken Burger,0
+R79,Chicken Pitta,0
+R79,Chicken Thighs,1
+R79,Chicken Wings,1
+R79,Chicken Wrap,1
+R79,Coleslaw,0
+R79,Corn on the Cob,1
+R79,Creamy Mash,0
+R79,Garlic Bread,0
+R79,Halloumi Burger,1
+R79,Halloumi Sticks,1
+R79,Hummus,0
+R79,Macho Peas,0
+R79,Mixed Leaf Salad,0
+R79,Pastel de Nata,0
+R79,Peri-Peri Chips,1
+R79,Spicy Rice,0
+R79,Veggie Burger,0
+R80,1/4 Chicken,0
+R80,Butterfly Chicken,1
+R80,Chicken Burger,0
+R80,Chicken Pitta,0
+R80,Chicken Thighs,0
+R80,Chicken Wings,0
+R80,Chicken Wrap,1
+R80,Coleslaw,1
+R80,Corn on the Cob,1
+R80,Creamy Mash,0
+R80,Garlic Bread,0
+R80,Halloumi Burger,0
+R80,Halloumi Sticks,0
+R80,Hummus,1
+R80,Macho Peas,0
+R80,Mixed Leaf Salad,0
+R80,Pastel de Nata,1
+R80,Peri-Peri Chips,0
+R80,Spicy Rice,1
+R80,Veggie Burger,0
+R81,1/4 Chicken,1
+R81,Butterfly Chicken,1
+R81,Chicken Burger,1
+R81,Chicken Pitta,1
+R81,Chicken Thighs,0
+R81,Chicken Wings,1
+R81,Chicken Wrap,1
+R81,Coleslaw,1
+R81,Corn on the Cob,1
+R81,Creamy Mash,1
+R81,Garlic Bread,0
+R81,Halloumi Burger,1
+R81,Halloumi Sticks,1
+R81,Hummus,1
+R81,Macho Peas,0
+R81,Mixed Leaf Salad,1
+R81,Pastel de Nata,1
+R81,Peri-Peri Chips,1
+R81,Spicy Rice,0
+R81,Veggie Burger,1
+R82,1/4 Chicken,1
+R82,Butterfly Chicken,1
+R82,Chicken Burger,1
+R82,Chicken Pitta,0
+R82,Chicken Thighs,1
+R82,Chicken Wings,1
+R82,Chicken Wrap,1
+R82,Coleslaw,1
+R82,Corn on the Cob,0
+R82,Creamy Mash,1
+R82,Garlic Bread,0
+R82,Halloumi Burger,1
+R82,Halloumi Sticks,0
+R82,Hummus,1
+R82,Macho Peas,1
+R82,Mixed Leaf Salad,0
+R82,Pastel de Nata,1
+R82,Peri-Peri Chips,0
+R82,Spicy Rice,1
+R82,Veggie Burger,1
+R83,1/4 Chicken,0
+R83,Butterfly Chicken,1
+R83,Chicken Burger,1
+R83,Chicken Pitta,0
+R83,Chicken Thighs,0
+R83,Chicken Wings,1
+R83,Chicken Wrap,1
+R83,Coleslaw,1
+R83,Corn on the Cob,1
+R83,Creamy Mash,0
+R83,Garlic Bread,0
+R83,Halloumi Burger,1
+R83,Halloumi Sticks,1
+R83,Hummus,1
+R83,Macho Peas,0
+R83,Mixed Leaf Salad,0
+R83,Pastel de Nata,1
+R83,Peri-Peri Chips,1
+R83,Spicy Rice,0
+R83,Veggie Burger,1
+R84,1/4 Chicken,1
+R84,Butterfly Chicken,1
+R84,Chicken Burger,1
+R84,Chicken Pitta,0
+R84,Chicken Thighs,1
+R84,Chicken Wings,1
+R84,Chicken Wrap,1
+R84,Coleslaw,0
+R84,Corn on the Cob,1
+R84,Creamy Mash,0
+R84,Garlic Bread,0
+R84,Halloumi Burger,1
+R84,Halloumi Sticks,0
+R84,Hummus,1
+R84,Macho Peas,0
+R84,Mixed Leaf Salad,0
+R84,Pastel de Nata,0
+R84,Peri-Peri Chips,1
+R84,Spicy Rice,1
+R84,Veggie Burger,1
+R85,1/4 Chicken,0
+R85,Butterfly Chicken,1
+R85,Chicken Burger,1
+R85,Chicken Pitta,1
+R85,Chicken Thighs,0
+R85,Chicken Wings,1
+R85,Chicken Wrap,1
+R85,Coleslaw,0
+R85,Corn on the Cob,1
+R85,Creamy Mash,0
+R85,Garlic Bread,0
+R85,Halloumi Burger,0
+R85,Halloumi Sticks,0
+R85,Hummus,1
+R85,Macho Peas,0
+R85,Mixed Leaf Salad,0
+R85,Pastel de Nata,0
+R85,Peri-Peri Chips,0
+R85,Spicy Rice,0
+R85,Veggie Burger,1
+R86,1/4 Chicken,0
+R86,Butterfly Chicken,1
+R86,Chicken Burger,0
+R86,Chicken Pitta,0
+R86,Chicken Thighs,1
+R86,Chicken Wings,1
+R86,Chicken Wrap,1
+R86,Coleslaw,1
+R86,Corn on the Cob,1
+R86,Creamy Mash,1
+R86,Garlic Bread,0
+R86,Halloumi Burger,1
+R86,Halloumi Sticks,1
+R86,Hummus,1
+R86,Macho Peas,0
+R86,Mixed Leaf Salad,0
+R86,Pastel de Nata,1
+R86,Peri-Peri Chips,1
+R86,Spicy Rice,1
+R86,Veggie Burger,1
+R87,1/4 Chicken,1
+R87,Butterfly Chicken,1
+R87,Chicken Burger,0
+R87,Chicken Pitta,0
+R87,Chicken Thighs,1
+R87,Chicken Wings,1
+R87,Chicken Wrap,1
+R87,Coleslaw,0
+R87,Corn on the Cob,1
+R87,Creamy Mash,0
+R87,Garlic Bread,0
+R87,Halloumi Burger,1
+R87,Halloumi Sticks,0
+R87,Hummus,0
+R87,Macho Peas,0
+R87,Mixed Leaf Salad,0
+R87,Pastel de Nata,0
+R87,Peri-Peri Chips,0
+R87,Spicy Rice,1
+R87,Veggie Burger,0
+R88,1/4 Chicken,1
+R88,Butterfly Chicken,1
+R88,Chicken Burger,1
+R88,Chicken Pitta,1
+R88,Chicken Thighs,1
+R88,Chicken Wings,1
+R88,Chicken Wrap,0
+R88,Coleslaw,1
+R88,Corn on the Cob,0
+R88,Creamy Mash,0
+R88,Garlic Bread,0
+R88,Halloumi Burger,1
+R88,Halloumi Sticks,0
+R88,Hummus,1
+R88,Macho Peas,0
+R88,Mixed Leaf Salad,0
+R88,Pastel de Nata,1
+R88,Peri-Peri Chips,0
+R88,Spicy Rice,0
+R88,Veggie Burger,1
+R89,1/4 Chicken,0
+R89,Butterfly Chicken,0
+R89,Chicken Burger,1
+R89,Chicken Pitta,0
+R89,Chicken Thighs,0
+R89,Chicken Wings,0
+R89,Chicken Wrap,0
+R89,Coleslaw,0
+R89,Corn on the Cob,1
+R89,Creamy Mash,0
+R89,Garlic Bread,0
+R89,Halloumi Burger,1
+R89,Halloumi Sticks,0
+R89,Hummus,0
+R89,Macho Peas,0
+R89,Mixed Leaf Salad,0
+R89,Pastel de Nata,1
+R89,Peri-Peri Chips,1
+R89,Spicy Rice,0
+R89,Veggie Burger,1
+R90,1/4 Chicken,0
+R90,Butterfly Chicken,1
+R90,Chicken Burger,0
+R90,Chicken Pitta,1
+R90,Chicken Thighs,1
+R90,Chicken Wings,1
+R90,Chicken Wrap,1
+R90,Coleslaw,0
+R90,Corn on the Cob,1
+R90,Creamy Mash,1
+R90,Garlic Bread,1
+R90,Halloumi Burger,1
+R90,Halloumi Sticks,0
+R90,Hummus,0
+R90,Macho Peas,1
+R90,Mixed Leaf Salad,1
+R90,Pastel de Nata,1
+R90,Peri-Peri Chips,0
+R90,Spicy Rice,1
+R90,Veggie Burger,1
+R91,1/4 Chicken,0
+R91,Butterfly Chicken,0
+R91,Chicken Burger,0
+R91,Chicken Pitta,0
+R91,Chicken Thighs,0
+R91,Chicken Wings,1
+R91,Chicken Wrap,0
+R91,Coleslaw,1
+R91,Corn on the Cob,1
+R91,Creamy Mash,0
+R91,Garlic Bread,1
+R91,Halloumi Burger,1
+R91,Halloumi Sticks,1
+R91,Hummus,1
+R91,Macho Peas,0
+R91,Mixed Leaf Salad,0
+R91,Pastel de Nata,0
+R91,Peri-Peri Chips,1
+R91,Spicy Rice,1
+R91,Veggie Burger,1
+R92,1/4 Chicken,1
+R92,Butterfly Chicken,1
+R92,Chicken Burger,0
+R92,Chicken Pitta,0
+R92,Chicken Thighs,0
+R92,Chicken Wings,0
+R92,Chicken Wrap,1
+R92,Coleslaw,0
+R92,Corn on the Cob,0
+R92,Creamy Mash,0
+R92,Garlic Bread,0
+R92,Halloumi Burger,1
+R92,Halloumi Sticks,1
+R92,Hummus,0
+R92,Macho Peas,0
+R92,Mixed Leaf Salad,0
+R92,Pastel de Nata,0
+R92,Peri-Peri Chips,0
+R92,Spicy Rice,0
+R92,Veggie Burger,1
+R93,1/4 Chicken,0
+R93,Butterfly Chicken,0
+R93,Chicken Burger,1
+R93,Chicken Pitta,0
+R93,Chicken Thighs,1
+R93,Chicken Wings,1
+R93,Chicken Wrap,1
+R93,Coleslaw,1
+R93,Corn on the Cob,1
+R93,Creamy Mash,1
+R93,Garlic Bread,0
+R93,Halloumi Burger,1
+R93,Halloumi Sticks,1
+R93,Hummus,1
+R93,Macho Peas,0
+R93,Mixed Leaf Salad,0
+R93,Pastel de Nata,0
+R93,Peri-Peri Chips,0
+R93,Spicy Rice,0
+R93,Veggie Burger,1
+R94,1/4 Chicken,1
+R94,Butterfly Chicken,1
+R94,Chicken Burger,0
+R94,Chicken Pitta,0
+R94,Chicken Thighs,1
+R94,Chicken Wings,1
+R94,Chicken Wrap,0
+R94,Coleslaw,0
+R94,Corn on the Cob,1
+R94,Creamy Mash,0
+R94,Garlic Bread,0
+R94,Halloumi Burger,1
+R94,Halloumi Sticks,1
+R94,Hummus,0
+R94,Macho Peas,0
+R94,Mixed Leaf Salad,0
+R94,Pastel de Nata,0
+R94,Peri-Peri Chips,0
+R94,Spicy Rice,0
+R94,Veggie Burger,1
+R95,1/4 Chicken,1
+R95,Butterfly Chicken,1
+R95,Chicken Burger,0
+R95,Chicken Pitta,1
+R95,Chicken Thighs,1
+R95,Chicken Wings,1
+R95,Chicken Wrap,1
+R95,Coleslaw,1
+R95,Corn on the Cob,0
+R95,Creamy Mash,0
+R95,Garlic Bread,0
+R95,Halloumi Burger,1
+R95,Halloumi Sticks,1
+R95,Hummus,0
+R95,Macho Peas,0
+R95,Mixed Leaf Salad,0
+R95,Pastel de Nata,1
+R95,Peri-Peri Chips,0
+R95,Spicy Rice,1
+R95,Veggie Burger,1
+R96,1/4 Chicken,0
+R96,Butterfly Chicken,1
+R96,Chicken Burger,1
+R96,Chicken Pitta,0
+R96,Chicken Thighs,1
+R96,Chicken Wings,1
+R96,Chicken Wrap,1
+R96,Coleslaw,1
+R96,Corn on the Cob,1
+R96,Creamy Mash,0
+R96,Garlic Bread,1
+R96,Halloumi Burger,1
+R96,Halloumi Sticks,0
+R96,Hummus,1
+R96,Macho Peas,0
+R96,Mixed Leaf Salad,1
+R96,Pastel de Nata,1
+R96,Peri-Peri Chips,1
+R96,Spicy Rice,0
+R96,Veggie Burger,1

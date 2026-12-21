@@ -1,0 +1,91 @@
+restaurant,country,wait,score,percent
+R02,United Kingdom,15,10,50.0
+R03,Ireland,18,16,80.0
+R04,Australia,8,13,65.0
+R05,South Africa,16,12,60.0
+R06,United Arab Emirates,21,15,75.0
+R07,South Africa,15,11,55.00000000000001
+R09,Canada,26,8,40.0
+R10,Malaysia,18,11,55.00000000000001
+R11,New Zealand,16,12,60.0
+R12,Pakistan,19,10,50.0
+R13,United States,21,8,40.0
+R14,South Africa,19,12,60.0
+R15,South Africa,10,16,80.0
+R17,Australia,7,15,75.0
+R18,United Kingdom,20,13,65.0
+R19,Malaysia,23,12,60.0
+R20,Pakistan,10,15,75.0
+R21,South Africa,10,18,90.0
+R22,United States,15,13,65.0
+R23,Australia,13,12,60.0
+R24,United Kingdom,24,11,55.00000000000001
+R25,United Arab Emirates,23,7,35.0
+R26,Malaysia,22,10,50.0
+R27,United States,18,13,65.0
+R28,Zimbabwe,26,10,50.0
+R29,South Africa,11,14,70.0
+R30,Pakistan,30,10,50.0
+R31,United Kingdom,18,13,65.0
+R32,Malaysia,23,11,55.00000000000001
+R33,South Africa,14,11,55.00000000000001
+R34,United Kingdom,12,11,55.00000000000001
+R35,United States,20,8,40.0
+R36,Australia,12,12,60.0
+R37,United Kingdom,18,9,45.0
+R39,Ireland,9,15,75.0
+R40,Malaysia,27,10,50.0
+R41,United Kingdom,17,7,35.0
+R43,United Kingdom,13,12,60.0
+R44,United Kingdom,30,12,60.0
+R46,Canada,16,13,65.0
+R47,South Africa,7,15,75.0
+R48,United Kingdom,17,12,60.0
+R49,Malaysia,12,13,65.0
+R50,Australia,19,9,45.0
+R51,South Africa,22,10,50.0
+R52,Malaysia,21,11,55.00000000000001
+R53,South Africa,17,10,50.0
+R54,Australia,15,13,65.0
+R55,United Kingdom,13,8,40.0
+R56,South Africa,23,14,70.0
+R57,South Africa,16,11,55.00000000000001
+R58,Australia,13,13,65.0
+R59,Ireland,7,17,85.0
+R60,South Africa,12,15,75.0
+R61,Zambia,19,11,55.00000000000001
+R62,Canada,21,12,60.0
+R63,United Kingdom,9,13,65.0
+R64,United Kingdom,26,10,50.0
+R65,United Arab Emirates,14,11,55.00000000000001
+R66,Ireland,21,14,70.0
+R67,United Arab Emirates,24,10,50.0
+R68,Zambia,21,10,50.0
+R69,United Kingdom,29,12,60.0
+R70,Canada,20,15,75.0
+R71,United Kingdom,24,5,25.0
+R72,United Kingdom,15,7,35.0
+R73,Zimbabwe,23,10,50.0
+R74,United Kingdom,15,14,70.0
+R75,South Africa,33,8,40.0
+R76,New Zealand,18,12,60.0
+R77,United Kingdom,12,13,65.0
+R78,United Kingdom,28,7,35.0
+R79,Australia,25,8,40.0
+R80,Australia,25,7,35.0
+R81,United States,18,16,80.0
+R82,Australia,14,14,70.0
+R83,United Kingdom,21,12,60.0
+R84,United Kingdom,20,12,60.0
+R85,Canada,18,8,40.0
+R86,United Kingdom,17,14,70.0
+R87,United Kingdom,17,8,40.0
+R88,New Zealand,24,11,55.00000000000001
+R89,Australia,11,6,30.0
+R90,Australia,28,14,70.0
+R91,Malaysia,19,10,50.0
+R92,Zambia,22,6,30.0
+R93,New Zealand,21,11,55.00000000000001
+R94,Canada,22,8,40.0
+R95,South Africa,19,12,60.0
+R96,South Africa,15,14,70.0
